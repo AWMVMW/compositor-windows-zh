@@ -2,6 +2,8 @@
 Compositor 的 Windows 中文版：第三方汉化重打包（非官方，MIT）
 # Compositor 使用说明（Windows 中文版 1.1.0）
 
+**下载**：安装包见 [Releases 页](https://github.com/AWMVMW/compositor-windows-zh/releases/tag/v1.1.0-zh)，文件名 `Compositor-Setup-1.1.0-zh.exe`，约 29.8 MB。下载后可核对 SHA256：`2C1645C329488E933567CC198AE448E38B0856F30C2EDC9AADB9C63380B8E6CA`。
+
 ## 一、软件简介
 
 Compositor 是一款面向图层与选区工作流的图像编辑器，最初由 Robbie Tilton 为 macOS 开发，设计目标是提供一套"够用即可"的合成工具，不追求复杂功能堆叠。
@@ -31,9 +33,10 @@ Compositor 是一款面向图层与选区工作流的图像编辑器，最初由
 
 ## 四、安装
 
-1. 双击 `Compositor-Setup-1.1.0-zh.exe`。
-2. 选择附加任务：可勾选创建桌面快捷方式、安装完成后立即运行。
-3. 按提示完成安装，默认安装目录为 `D:\Program\Compositor`。
+1. 从 [Releases 页](https://github.com/AWMVMW/compositor-windows-zh/releases/tag/v1.1.0-zh) 下载 `Compositor-Setup-1.1.0-zh.exe`。
+2. 双击运行安装包。
+3. 选择附加任务：可勾选创建桌面快捷方式、安装完成后立即运行。
+4. 按提示完成安装，默认安装目录为 `D:\Program\Compositor`。
 
 如需更换安装位置，可在安装向导的目录页修改；程序不写系统目录，移动后仍可正常运行。
 
